@@ -3,8 +3,8 @@
 The workshop follows five learning steps: **Understand → Design → Build → Test
 and improve → Make reusable**. Clarify your problem, compare approaches, create
 a small version, check it and preserve what works. Return to earlier steps when
-you learn something new. The steps guide the teaching; choose your depth rather
-than treating them as five compulsory deliverables.
+you learn something new. Choose your depth. Each phase leaves a short saved
+artifact; unfinished work is recorded honestly rather than presented as complete.
 
 ## Continue one problem
 
@@ -17,7 +17,15 @@ Choose a depth: a useful first result, one meaningful improvement, or reuse for 
 new case. You do not have to complete all three. [Prepared planning help](planning/README.md)
 is available if needed; it is not a script everyone must follow.
 
+## Save work between phases
+
+Before moving to another phase, follow [Save the work, start a fresh chat](phase-handoffs.md):
+keep a problem brief, design, build record with actual files, check record and
+reuse instructions. Review the current artifact, open a new chat and explicitly
+read the relevant files. The [small note template](phase-note-template.md) is optional help.
+
 ## Additional optional resources
+
 
 These routes are available if you choose them. They are not separate examples
 that the facilitator switches to during the five-step story.

@@ -14,7 +14,10 @@ requirements, not facts about your organisation.
 Start in chat: ask Copilot to interview you, up to three questions one at a time.
 Check its summary and correct assumptions. No files are needed for this opening.
 After files are introduced, [brief-first.json](inputs/brief-first.json) preserves
-the same requirements for the facilitator's checks.
+the same requirements for the facilitator's checks. Save your own problem brief
+after the file explanation, review it and read it in a fresh chat for Design.
+Follow the [phase handoffs](../phase-handoffs.md): each phase saves a small artifact
+for the next chat. Keep actual working files and record unfinished work honestly.
 
 ## Choose your depth
 

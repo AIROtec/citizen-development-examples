@@ -23,6 +23,15 @@ worked planning examples, fixed-rule checks, improvements, review and reuse.
 [Optional planning help](exercises/planning/README.md) includes checked fixtures
 and a small Python checker. It does not establish a successful live agent run.
 
+## Save an artifact, start a fresh chat
+
+Each phase keeps a short record: problem brief, design, build record plus actual
+working files, check record and reuse instructions. Follow the [phase handoffs](exercises/phase-handoffs.md).
+Review the artifact, open a new chat and explicitly read only the files needed for
+the next phase. The [small note template](exercises/phase-note-template.md) is optional help.
+Start the opening in chat; save the first brief after files have been introduced.
+Keep assumptions and unfinished work visible. Do not copy the whole transcript.
+
 ## Additional optional tasks
 
 The learning steps are **Understand → Design → Build → Test and improve → Make

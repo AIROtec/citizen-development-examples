@@ -6,6 +6,12 @@ prepared teaching aids, not an observed Copilot run or a required pipeline.
 
 The opening is chat only. After files are explained:
 
+Save your own phase artifacts using the [handoff guide](../phase-handoffs.md).
+Review each one and start the next phase in a fresh chat with only the relevant
+files. These worked fixtures supplement your record; they do not replace it.
+
+Prepared files available:
+
 - `inputs/brief-first.json` records the 30-minute, six-person meeting requirements.
 - `worked/agenda-first.json` is a prepared 30-minute agenda.
 - `worked/agenda-overlap.json` is a deliberately flawed agenda: 35 scheduled

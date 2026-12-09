@@ -1,5 +1,8 @@
 # My working method
 
+Use this as optional help for `05-reuse.md`. Link the current working files and
+the relevant evidence from earlier [phase artifacts](phase-handoffs.md).
+
 - Goal and intended user:
 - Where the working files are saved:
 - Input file, required fields and example:
