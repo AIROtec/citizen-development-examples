@@ -6,24 +6,27 @@ a small version, check it and preserve what works. Return to earlier steps when
 you learn something new. The steps guide the teaching; choose your depth rather
 than treating them as five compulsory deliverables.
 
-**No problem of your own? Start here.** Choose one of the supplied routes below.
-Each has a ready-to-use input and three task levels. Start at Level 1 if unsure;
-choose a harder task if it suits you. You do not have to complete all three levels.
+## Continue one problem
 
-| Route | Open this input | Level 1 | Level 2 | Level 3 |
-| --- | --- | --- | --- | --- |
-| [Numbers](numbers/BRIEF.md) | [sales-first.csv](numbers/inputs/sales-first.csv) | A sales summary | A monthly report | A reusable reporting method |
-| [Writing](writing/BRIEF.md) | [notes-first.md](writing/inputs/notes-first.md) | An action list | A useful meeting handoff | A method for different notes |
-| [Maintenance tasks](records/BRIEF.md) | [records-first.csv](records/inputs/records-first.csv) | A findings list | A follow-up view | A reusable task check |
+Start with a small problem of your own, or use the shared [meeting-planning
+brief](planning/BRIEF.md). Keep that same problem through the workshop.
+Copilot interviews you first; files and optional fixed-rule checks come later.
+The shared case is a 30-minute handover meeting for six colleagues.
 
-Start in chat with a small problem of your own. Ask Copilot to interview you
-(up to three questions, one at a time), then summarise your need. Correct any
-misunderstanding. Need an idea? Plan a fictional 30-minute team meeting for six
-colleagues to improve handovers. No files or code are needed yet.
-After the files explanation, choose a route and read its BRIEF.md. Writing Level 1 is an easy place
-to begin if you prefer text to numbers. A small permitted personal problem is
-also welcome; the supplied tasks are complete starting points, not a fallback
-that requires a personal idea first.
+Choose a depth: a useful first result, one meaningful improvement, or reuse for a
+new case. You do not have to complete all three. [Prepared planning help](planning/README.md)
+is available if needed; it is not a script everyone must follow.
+
+## Additional optional resources
+
+These routes are available if you choose them. They are not separate examples
+that the facilitator switches to during the five-step story.
+
+| Route | Starting input | Possible result |
+| --- | --- | --- |
+| [Numbers](numbers/BRIEF.md) | [sales-first.csv](numbers/inputs/sales-first.csv) | A sales summary or report |
+| [Writing](writing/BRIEF.md) | [notes-first.md](writing/inputs/notes-first.md) | An action list or meeting handoff |
+| [Maintenance tasks](records/BRIEF.md) | [records-first.csv](records/inputs/records-first.csv) | A findings list or reusable check |
 
 The brief gives a goal and what makes the result useful. You choose the requests,
 tools, steps and format with Copilot. Keep inputs unchanged, save your own work

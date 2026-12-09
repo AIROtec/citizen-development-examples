@@ -1,4 +1,0 @@
-OrderID,OrderDate,DeliveryDate,Status,AmountEUR
-A01,2026-01-30,2026-02-02,Completed,100
-A02,2026-01-31,2026-02-03,Cancelled,200
-A03,2026-02-02,2026-02-04,Completed,150

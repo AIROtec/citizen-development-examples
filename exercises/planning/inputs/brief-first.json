@@ -1,0 +1,16 @@
+{
+  "fictional": true,
+  "meeting_minutes": 30,
+  "participants": 6,
+  "goal": "Agree one handover improvement and a next action with an owner",
+  "required_topic_ids": [
+    "purpose",
+    "handover",
+    "decision",
+    "next_steps"
+  ],
+  "human_checks": [
+    "Will the discussion support the goal?",
+    "Is it clear how the next action and owner will be agreed?"
+  ]
+}

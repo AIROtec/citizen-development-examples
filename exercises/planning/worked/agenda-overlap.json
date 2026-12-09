@@ -1,0 +1,26 @@
+[
+  {
+    "id": "purpose",
+    "topic": "Purpose and intended outcome",
+    "start_minute": 0,
+    "end_minute": 5
+  },
+  {
+    "id": "handover",
+    "topic": "Current handover issues",
+    "start_minute": 5,
+    "end_minute": 20
+  },
+  {
+    "id": "decision",
+    "topic": "Choose one improvement",
+    "start_minute": 15,
+    "end_minute": 25
+  },
+  {
+    "id": "next_steps",
+    "topic": "Agree next action and owner",
+    "start_minute": 25,
+    "end_minute": 30
+  }
+]

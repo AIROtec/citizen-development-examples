@@ -16,7 +16,7 @@ not establish factual accuracy.
 
 ## Later: after the files explanation
 
-The facilitator can open sales-first.csv and verify a Cancelled order's identifier
-and amount directly in the file, then compare with checked-fact.md. These saved
-files support that later illustration; they are not required for the opening chat.
-Choose a route and task level for your own practice; worked checkpoints are optional help.
+Save your own agreed requirements or open meeting-brief.json, which records the
+same 30-minute meeting problem. Compare its requirements with checked-fact.md.
+Continue with your own problem or the shared planning example throughout.
+Worked checkpoints for other routes are optional resources, not the teaching sequence.

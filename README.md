@@ -10,12 +10,20 @@ All people, orders, meetings and maintenance tasks in these examples are fiction
    extract the ZIP, and open the extracted folder in your agent application.
 2. In Copilot, start with **Interactive** session mode and **Ask every time** tool
    permissions. Sandboxing is a separate access boundary; keep it in effect.
-3. **No problem of your own?** Choose a supplied route below and open its starting
-   input. Start at Level 1 if unsure. You do not have to finish all levels.
+3. Choose your own small problem or the shared meeting-planning brief below.
+   Begin in chat, then use files when useful. Choose your depth; no need to finish all levels.
 4. Read the brief, describe the result you want in your own words, and choose your
    approach with the agent. Keep originals unchanged; save your own work in `work/`.
 
-## Choose a task
+## Keep one problem throughout
+
+Use your own small problem or the shared [meeting-planning brief](exercises/planning/BRIEF.md).
+Start in chat; files come later. The same 30-minute handover meeting carries the
+worked planning examples, fixed-rule checks, improvements, review and reuse.
+[Optional planning help](exercises/planning/README.md) includes checked fixtures
+and a small Python checker. It does not establish a successful live agent run.
+
+## Additional optional tasks
 
 The learning steps are **Understand → Design → Build → Test and improve → Make
 reusable**. Clarify your goal and success criteria, compare approaches, build a

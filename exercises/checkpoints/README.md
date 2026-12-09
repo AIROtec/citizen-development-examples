@@ -10,7 +10,7 @@ checkpoint contains its own inputs, method or code, saved result, source checks
 and restart instructions. You do not need earlier chat history or earlier folders.
 Write your own requests. Keep the saved examples and create outputs under new names.
 
-- [Shared opening](00-shared-opening/README.md): your own problem and an AI interview; an optional meeting scenario and later file-check material.
+- [Shared opening](00-shared-opening/README.md): your own problem and an AI interview; the same meeting brief after files are introduced.
 - [Agent and Python source workflow](00-source-to-report/README.md): locate, inspect, resolve, prepare and report; four additional checkpoints before the clean-CSV exercises.
 - [Numbers](numbers/README.md): Completed-order report and monthly totals.
 - [Writing](writing/README.md): action list, source references and unknowns.
