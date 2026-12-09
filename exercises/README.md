@@ -9,6 +9,12 @@ or analysis, or an index linking the actual working files.
 
 ## Continue one problem
 
+Before the first prompt, read [data and connections](data-and-connections.md):
+use fictional or explicitly permitted information. Content sent to a cloud model
+goes to its service/provider for processing. During Design, record external
+dependencies, allowed access and data destinations; no corporate connection is
+required for practice.
+
 Start with a small problem of your own, or use the shared [meeting-planning
 brief](planning/BRIEF.md). Keep that same problem through the workshop.
 Copilot interviews you first; files and optional fixed-rule checks come later.

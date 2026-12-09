@@ -51,9 +51,17 @@ frontmatter containing a lowercase, hyphenated `name` and a `description` of
 what the skill does and when to use it. Keep Interactive + Ask every time;
 packaging a skill does not require broader tool permissions.
 
+YAML frontmatter means the short metadata block between `---` lines at the top
+of the file. The facilitator shows its name/description, instructions and file
+links before you create the package; you do not need to memorize its syntax.
+
 A skill guides the agent; it does not install runtimes, file tools, dependencies
 or permissions. Record what the method needs and what was actually available.
 Keep the entry point concise and read supporting files only when relevant.
+
+Carry forward the [data route and connection dependencies](data-and-connections.md)
+from your design. Check the recipient and allowed data before sharing a skill;
+exclude credentials and private examples that the recipient may not receive.
 
 Preserve everything needed for reuse, including decisions and limits. Keep
 unused drafts out of the active file index and label retained history. A new

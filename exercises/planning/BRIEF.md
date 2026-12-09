@@ -12,6 +12,10 @@ purpose, current handover issues, a decision and next steps. These are fictional
 requirements, not facts about your organisation.
 
 Start in chat: ask Copilot to interview you, up to three questions one at a time.
+First check [what data may be sent](../data-and-connections.md). Use fictional or
+explicitly permitted input; a live calendar connection is not required. During
+Design, record any external source, access/policy dependency, data destination
+and fallback before relying on it.
 Check its summary and correct assumptions. No files are needed for this opening.
 Three questions is a starting point; resolve essential unknowns before building.
 After files are introduced, [brief-first.json](inputs/brief-first.json) preserves

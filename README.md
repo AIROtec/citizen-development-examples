@@ -6,6 +6,12 @@ All people, orders, meetings and maintenance tasks in these examples are fiction
 
 ## Start here
 
+Before sending anything, read [data and connections](exercises/data-and-connections.md).
+Cloud-model requests send included content to the AI service/provider for processing.
+Use the approved account/model and fictional or explicitly permitted data; confirm
+company rules for data, external access and sharing. No live corporate connection
+is needed. Dependencies and data destinations belong in the design.
+
 1. [Download the files](https://github.com/AIROtec/citizen-development-examples/archive/refs/heads/main.zip),
    extract the ZIP, and open the extracted folder in your agent application.
 2. In Copilot, start with **Interactive** session mode and **Ask every time** tool

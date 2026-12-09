@@ -9,6 +9,7 @@ prompts with useful information and preserve earlier phase work.
 - Goal, scope and constraints:
 - Decisions and confirmed facts, with sources:
 - Assumptions, unanswered questions and unfinished work:
+- For connected work: source/data category → access tool → AI provider → saved/shared output; approved scope, dependencies, verified/unknown status and fallback. See [data and connections](data-and-connections.md).
 
 ## Result or file index
 
