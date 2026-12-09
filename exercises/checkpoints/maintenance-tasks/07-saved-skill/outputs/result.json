@@ -1,0 +1,24 @@
+[
+  {
+    "id": "N02",
+    "task": "Replace worn filter",
+    "issues": [
+      "missing Owner",
+      "overdue at fictional review date 2026-03-10"
+    ]
+  },
+  {
+    "id": "N04",
+    "task": "Check control panel",
+    "issues": [
+      "missing DueDate"
+    ]
+  },
+  {
+    "id": "N05",
+    "task": "Inspect drain pipe",
+    "issues": [
+      "invalid DueDate"
+    ]
+  }
+]

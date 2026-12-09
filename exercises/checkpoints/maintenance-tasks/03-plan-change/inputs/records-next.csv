@@ -1,0 +1,6 @@
+RecordID,Task,Owner,DueDate,Status,Priority
+N01,Inspect duct seal,Kai,2026-03-11,Open,Normal
+N02,Replace worn filter,,2026-03-09,Open,High
+N03,Clean fan housing,Jo,2026-03-15,Closed,Normal
+N04,Check control panel,Mira,,Open,Normal
+N05,Inspect drain pipe,Teo,2026-02-30,Open,Normal

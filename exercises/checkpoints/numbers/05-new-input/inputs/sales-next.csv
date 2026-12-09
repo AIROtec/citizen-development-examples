@@ -1,0 +1,4 @@
+OrderID,OrderDate,DeliveryDate,Status,AmountEUR
+B01,2026-01-29,2026-02-01,Completed,80
+B02,2026-01-31,2026-02-03,Cancelled,120
+B03,2026-02-03,2026-02-05,Completed,220

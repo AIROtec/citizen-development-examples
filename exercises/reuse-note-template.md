@@ -1,0 +1,20 @@
+# My working method
+
+- Goal and intended user:
+- Where the working files are saved:
+- Input file, required fields and example:
+- Source origin, version/capture time and requested scope/filters:
+- Preparation steps, unresolved values, decisions and their source evidence:
+- Rules and important decisions:
+- How to run again (actual application/session, script or instructions):
+- Python version and dependencies, if any:
+- Where the output is saved:
+- One source-based check and its result:
+- Preparation audit and checks between raw input, prepared data and final result:
+- What to do if input is invalid or execution fails:
+- What I changed and rechecked:
+- What remains unfinished or untested:
+- Who to ask if a run fails or the result is unclear:
+
+Use actual observed paths and steps. Do not copy the whole chat as a substitute
+for the method. A skill is optional.

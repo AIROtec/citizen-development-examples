@@ -1,0 +1,7 @@
+{
+  "B03": {
+    "status": "Completed",
+    "source": "sources/status-update-next.md, item B03",
+    "reason": "The update explicitly identifies B03 as Completed; the earlier A03 decision does not apply."
+  }
+}

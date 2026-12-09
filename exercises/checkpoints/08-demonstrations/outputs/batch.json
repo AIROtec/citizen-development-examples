@@ -1,0 +1,23 @@
+{
+  "complete": false,
+  "processed_files": 2,
+  "input_files": 3,
+  "processed_total_eur": "550",
+  "files": [
+    {
+      "file": "sales-first.csv",
+      "status": "processed",
+      "total_eur": "250"
+    },
+    {
+      "file": "sales-missing-status.csv",
+      "status": "failed",
+      "reason": "Missing required columns: Status"
+    },
+    {
+      "file": "sales-next.csv",
+      "status": "processed",
+      "total_eur": "300"
+    }
+  ]
+}

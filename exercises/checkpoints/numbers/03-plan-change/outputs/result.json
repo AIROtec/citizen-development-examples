@@ -1,0 +1,10 @@
+{
+  "total_eur": "250",
+  "count": 2,
+  "excluded": [
+    {
+      "id": "A02",
+      "amount": "200"
+    }
+  ]
+}

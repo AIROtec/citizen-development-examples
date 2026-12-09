@@ -1,0 +1,33 @@
+[
+  {
+    "id": "L02",
+    "before": {
+      "OrderLineID": "L02",
+      "Quantity": "5",
+      "DeliveryDate": "2026-03-13"
+    },
+    "after": {
+      "OrderLineID": "L02",
+      "Quantity": "7",
+      "DeliveryDate": "2026-03-16"
+    }
+  },
+  {
+    "id": "L03",
+    "before": {
+      "OrderLineID": "L03",
+      "Quantity": "2",
+      "DeliveryDate": "2026-03-15"
+    },
+    "after": null
+  },
+  {
+    "id": "L04",
+    "before": null,
+    "after": {
+      "OrderLineID": "L04",
+      "Quantity": "1",
+      "DeliveryDate": "2026-03-18"
+    }
+  }
+]

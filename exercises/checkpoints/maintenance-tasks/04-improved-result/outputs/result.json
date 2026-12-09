@@ -1,0 +1,30 @@
+[
+  {
+    "id": "R02",
+    "task": "Check fan belt",
+    "issues": [
+      "missing Owner"
+    ]
+  },
+  {
+    "id": "R03",
+    "task": "Clean air intake",
+    "issues": [
+      "missing DueDate"
+    ]
+  },
+  {
+    "id": "R05",
+    "task": "Record airflow reading",
+    "issues": [
+      "overdue at fictional review date 2026-03-10"
+    ]
+  },
+  {
+    "id": "R06",
+    "task": "Check mounting bolts",
+    "issues": [
+      "invalid Status"
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "input_file": "orders-next.csv",
+  "input_rows": 3,
+  "ready": true,
+  "issues": [],
+  "changes": [
+    {
+      "id": "B01",
+      "source": {
+        "Order": "B01",
+        "Ordered": "29/01/2026",
+        "Delivered": "01/02/2026",
+        "State": "DONE",
+        "NetEUR": "80,00"
+      },
+      "prepared": {
+        "OrderID": "B01",
+        "OrderDate": "2026-01-29",
+        "DeliveryDate": "2026-02-01",
+        "Status": "Completed",
+        "AmountEUR": "80.00"
+      },
+      "decision": null
+    },
+    {
+      "id": "B02",
+      "source": {
+        "Order": "B02",
+        "Ordered": "31/01/2026",
+        "Delivered": "03/02/2026",
+        "State": "VOID",
+        "NetEUR": "120,00"
+      },
+      "prepared": {
+        "OrderID": "B02",
+        "OrderDate": "2026-01-31",
+        "DeliveryDate": "2026-02-03",
+        "Status": "Cancelled",
+        "AmountEUR": "120.00"
+      },
+      "decision": null
+    },
+    {
+      "id": "B03",
+      "source": {
+        "Order": "B03",
+        "Ordered": "03/02/2026",
+        "Delivered": "05/02/2026",
+        "State": "Closed",
+        "NetEUR": "220,00"
+      },
+      "prepared": {
+        "OrderID": "B03",
+        "OrderDate": "2026-02-03",
+        "DeliveryDate": "2026-02-05",
+        "Status": "Completed",
+        "AmountEUR": "220.00"
+      },
+      "decision": {
+        "status": "Completed",
+        "source": "sources/status-update-next.md, item B03",
+        "reason": "The update explicitly identifies B03 as Completed; the earlier A03 decision does not apply."
+      }
+    }
+  ],
+  "decision_check": "Source/reason fields checked for presence; their truth must be checked against the source"
+}

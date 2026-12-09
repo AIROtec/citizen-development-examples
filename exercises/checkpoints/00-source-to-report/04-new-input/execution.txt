@@ -1,0 +1,2 @@
+Observed local Python 3.15.3; exit 0
+Prepared normalized.csv and audit.json; verify changes before calculating

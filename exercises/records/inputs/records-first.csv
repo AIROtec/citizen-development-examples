@@ -1,0 +1,7 @@
+RecordID,Task,Owner,DueDate,Status,Priority
+R01,Inspect ventilation filter,Maya,2026-03-12,Open,High
+R02,Check fan belt,,2026-03-13,Open,Normal
+R03,Clean air intake,Leon,,Open,Normal
+R04,Test alarm sensor,Sana,2026-03-09,Closed,Normal
+R05,Record airflow reading,Ivo,2026-03-08,Open,High
+R06,Check mounting bolts,Nora,2026-03-14,Waiting,Normal

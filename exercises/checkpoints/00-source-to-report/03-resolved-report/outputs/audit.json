@@ -1,0 +1,67 @@
+{
+  "input_file": "orders-first.csv",
+  "input_rows": 3,
+  "ready": true,
+  "issues": [],
+  "changes": [
+    {
+      "id": "A01",
+      "source": {
+        "Order": "A01",
+        "Ordered": "30/01/2026",
+        "Delivered": "02/02/2026",
+        "State": "DONE",
+        "NetEUR": "100,00"
+      },
+      "prepared": {
+        "OrderID": "A01",
+        "OrderDate": "2026-01-30",
+        "DeliveryDate": "2026-02-02",
+        "Status": "Completed",
+        "AmountEUR": "100.00"
+      },
+      "decision": null
+    },
+    {
+      "id": "A02",
+      "source": {
+        "Order": "A02",
+        "Ordered": "31/01/2026",
+        "Delivered": "03/02/2026",
+        "State": "VOID",
+        "NetEUR": "200,00"
+      },
+      "prepared": {
+        "OrderID": "A02",
+        "OrderDate": "2026-01-31",
+        "DeliveryDate": "2026-02-03",
+        "Status": "Cancelled",
+        "AmountEUR": "200.00"
+      },
+      "decision": null
+    },
+    {
+      "id": "A03",
+      "source": {
+        "Order": "A03",
+        "Ordered": "02/02/2026",
+        "Delivered": "04/02/2026",
+        "State": "Closed",
+        "NetEUR": "150,00"
+      },
+      "prepared": {
+        "OrderID": "A03",
+        "OrderDate": "2026-02-02",
+        "DeliveryDate": "2026-02-04",
+        "Status": "Completed",
+        "AmountEUR": "150.00"
+      },
+      "decision": {
+        "status": "Completed",
+        "source": "sources/status-update-first.md, item A03",
+        "reason": "The row-specific update explicitly states that delivery was completed."
+      }
+    }
+  ],
+  "decision_check": "Source/reason fields checked for presence; their truth must be checked against the source"
+}

@@ -1,0 +1,3 @@
+Observed local exit code: 2
+Cannot create report: Missing required columns: Status
+No output created at the new output path.
