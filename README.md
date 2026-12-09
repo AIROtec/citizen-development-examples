@@ -34,6 +34,13 @@ then follow only the links needed for the next phase. The [small note template](
 Start the opening in chat; save the first brief after files have been introduced.
 Keep assumptions and unfinished work visible. Do not copy the whole transcript.
 
+## Final outcome: a reusable skill
+
+[Package your checked method as a skill](exercises/package-as-skill.md), with
+SKILL.md linking the phase documents and all needed scripts, templates, examples
+and check evidence inside one folder. Load it in a fresh chat and test a new case.
+Record packaged, loaded and checked separately; do not claim unrun tests passed.
+
 ## Additional optional tasks
 
 The learning steps are **Understand → Design → Build → Test and improve → Make

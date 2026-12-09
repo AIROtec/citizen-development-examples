@@ -40,4 +40,8 @@ people's commitments. Ask for clarification when important information is missin
 The optional checker verifies time intervals and topic IDs. A topic label alone
 cannot prove that discussion will be useful or that people agreed to an action.
 
+Finish by [packaging the working method as a skill](../package-as-skill.md),
+including the Markdown phase documents and all needed files. Test it in a fresh
+chat with a new case. Record incomplete packaging or checks honestly.
+
 [Worked help](README.md) is available if needed. Try your own approach first.

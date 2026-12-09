@@ -16,7 +16,7 @@ to make it the only file. Keep the entry point concise and useful.
 | 2. Design | Design, e.g. `design.md` | Chosen approach and why, scope and planned checks; links to sketches, workbook layouts or sample input/output where useful |
 | 3. Build | Build description or index, e.g. `build.md` | What exists, how to use it and actual run status; links to scripts, workbooks, documents, inputs or outputs |
 | 4. Test and improve | Analysis, e.g. `analysis.md` | Expected versus actual results, evidence, changes/rechecks and checks not run; links to improved files, logs or checked examples |
-| 5. Make reusable | Next-use guide or index, e.g. `README.md` | Required files, use/check steps, limits, owner and human review; links to the reusable tool, workbook, template or optional skill |
+| 5. Package as a skill | `SKILL.md` | Use/check instructions, limits, owner and links to the phase documents, scripts, templates, examples and evidence inside one skill folder |
 
 The filenames are examples; the Markdown entry point is the common practice.
 Use the [entry-point template](phase-note-template.md) if helpful, or write your
@@ -58,6 +58,6 @@ of entirely empty context or correct output. Inspect what was actually read.
 
 Keep choosing your own difficulty. If work is unfinished, capture that status
 and the next action in the Markdown entry point. Do not invent completed work
-to fill a section. Formal skills and extra challenge levels remain optional.
+to fill a section. Extra challenge levels remain optional. The final step is to [package the method as a skill](package-as-skill.md) and check it on a new case in a fresh chat.
 Prepared examples are help, not evidence that your own work or a fresh-chat
 handoff succeeded. These handoffs remain to be rehearsed live.

@@ -22,7 +22,7 @@ The saved Markdown report is a readable worked rendering; a Python rerun creates
 
 ## Continue
 
-Read skill-example/README.md. Skill creation and use remain optional.
+Read skill-example/README.md for optional prepared help. The workshop ends by packaging your own checked method as a skill and testing a new case.
 
 Local script execution was checked on Python 3.15.3; writing
 examples were source-reviewed in the authoring session. These are not recordings

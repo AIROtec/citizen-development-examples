@@ -44,6 +44,7 @@ first and buffer against brief-first, then missing-time against the same brief;
 keep all three outcomes visible. Do not call two passes a complete batch success.
 
 For a reuse demonstration, save the brief, your planning instructions, relevant
-checks, limitations and the actual way to run them. A prompt or template is enough;
-a formal skill is optional. Record who reviews the plan before anyone acts on it.
+checks, limitations and the actual way to run them. Then [package the method
+as a skill](../package-as-skill.md), including those documents, the checker if
+used, templates and examples. Test actual loading and a new case in a fresh chat. Record who reviews the plan before anyone acts on it.
 Do not treat these worked files as evidence of live model performance or learning.

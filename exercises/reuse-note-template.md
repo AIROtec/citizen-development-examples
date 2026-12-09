@@ -21,4 +21,5 @@ the relevant evidence from earlier [phase artifacts](phase-handoffs.md).
 - Who to ask if a run fails or the result is unclear:
 
 Use actual observed paths and steps. Do not copy the whole chat as a substitute
-for the method. A skill is optional.
+for the method. Package these instructions and the working files as a skill;
+see [package-as-skill.md](package-as-skill.md).

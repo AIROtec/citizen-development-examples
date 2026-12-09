@@ -54,4 +54,6 @@ again; [reuse-note-template.md](reuse-note-template.md) is optional help.
 Worked answers are supplied intentionally; try the task first if you want an
 unaided attempt. They do not prove that Copilot ran anything on your machine.
 Python is available for tasks that benefit from code; the writing route does not
-require it. A formal skill and the complete source-to-report workflow are optional.
+require it. The complete source-to-report workflow is optional. Finish by [packaging your
+checked method as a skill](package-as-skill.md), including the Markdown entry
+points and all needed working files, then check it on a new case in a fresh chat.
