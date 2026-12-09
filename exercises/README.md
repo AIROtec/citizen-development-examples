@@ -10,8 +10,10 @@ choose a harder task if it suits you. You do not have to complete all three leve
 | [Writing](writing/BRIEF.md) | [notes-first.md](writing/inputs/notes-first.md) | An action list | A useful meeting handoff | A method for different notes |
 | [Maintenance tasks](records/BRIEF.md) | [records-first.csv](records/inputs/records-first.csv) | A findings list | A follow-up view | A reusable task check |
 
-The shared opening uses only chat: ask a simple question about a familiar topic,
-then request a shorter or clearer answer. No files or code are needed yet.
+Start in chat with a small problem of your own. Ask Copilot to interview you
+(up to three questions, one at a time), then summarise your need. Correct any
+misunderstanding. Need an idea? Plan a fictional 30-minute team meeting for six
+colleagues to improve handovers. No files or code are needed yet.
 After the files explanation, choose a route and read its BRIEF.md. Writing Level 1 is an easy place
 to begin if you prefer text to numbers. A small permitted personal problem is
 also welcome; the supplied tasks are complete starting points, not a fallback
