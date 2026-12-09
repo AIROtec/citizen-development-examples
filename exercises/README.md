@@ -10,8 +10,9 @@ choose a harder task if it suits you. You do not have to complete all three leve
 | [Writing](writing/BRIEF.md) | [notes-first.md](writing/inputs/notes-first.md) | An action list | A useful meeting handoff | A method for different notes |
 | [Maintenance tasks](records/BRIEF.md) | [records-first.csv](records/inputs/records-first.csv) | A findings list | A follow-up view | A reusable task check |
 
-For the shared opening, everyone briefly inspects sales-first.csv and checks one
-fact. Then choose a route and read its BRIEF.md. Writing Level 1 is an easy place
+The shared opening uses only chat: ask a simple question about a familiar topic,
+then request a shorter or clearer answer. No files or code are needed yet.
+After the files explanation, choose a route and read its BRIEF.md. Writing Level 1 is an easy place
 to begin if you prefer text to numbers. A small permitted personal problem is
 also welcome; the supplied tasks are complete starting points, not a fallback
 that requires a personal idea first.
