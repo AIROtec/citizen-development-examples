@@ -29,17 +29,24 @@ Each phase keeps its actual useful artifacts: a brief, design sketch, script,
 Excel workbook, document, example data, checked output or reusable template.
 Every phase has a Markdown entry point: the whole spec/design/analysis or an
 index linking the other artifacts, decisions, status, checks and next action. Follow the [phase handoffs](exercises/phase-handoffs.md).
-Review that Markdown file and its artifacts. In a new chat, read it first,
+Review that Markdown file and its artifacts. In a fresh conversation in the same
+working folder/current checkout, verify the files are present and read it first,
 then follow only the links needed for the next phase. The [small note template](exercises/phase-note-template.md) is optional help.
 Start the opening in chat; save the first brief after files have been introduced.
 Keep assumptions and unfinished work visible. Do not copy the whole transcript.
+Project instructions and memory may remain; select relevant context deliberately.
+Markdown is our default for text documents; JSON holds structured data.
 
 ## Final outcome: a reusable skill
 
 [Package your checked method as a skill](exercises/package-as-skill.md), with
 SKILL.md linking the phase documents and all needed scripts, templates, examples
-and check evidence inside one folder. Load it in a fresh chat and test a new case.
-Record packaged, loaded and checked separately; do not claim unrun tests passed.
+and check evidence inside one folder. Every difficulty level finishes with a skill;
+text-only is valid. Separate reusable rules, variable inputs and original examples.
+Load it in a fresh conversation in the same workspace and test a new case, then
+a request missing essential information. Expect clarification before action.
+Skills do not install tools, runtimes or permissions. Record packaged, loaded,
+new-case and missing-input checks separately; do not claim unrun tests passed.
 
 ## Additional optional tasks
 
@@ -51,9 +58,9 @@ to finish every step. Your own small problem is welcome.
 
 | Route | Starting input | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- | --- |
-| [Numbers](exercises/numbers/BRIEF.md) | [Sales CSV](exercises/numbers/inputs/sales-first.csv) | Sales summary | Monthly report | Reusable reporting method |
-| [Writing](exercises/writing/BRIEF.md) | [Meeting notes](exercises/writing/inputs/notes-first.md) | Action list | Meeting handoff | Method for different notes |
-| [Maintenance tasks](exercises/records/BRIEF.md) | [Task list](exercises/records/inputs/records-first.csv) | Findings list | Follow-up view | Reusable check |
+| [Numbers](exercises/numbers/BRIEF.md) | [Sales CSV](exercises/numbers/inputs/sales-first.csv) | Sales summary | Monthly report | Harder input / failure handling |
+| [Writing](exercises/writing/BRIEF.md) | [Meeting notes](exercises/writing/inputs/notes-first.md) | Action list | Meeting handoff | Harder notes / missing information |
+| [Maintenance tasks](exercises/records/BRIEF.md) | [Task list](exercises/records/inputs/records-first.csv) | Findings list | Follow-up view | Harder input / failure handling |
 
 Each brief gives a goal and what makes the result useful. Decide how to solve it;
 there is no required tool sequence or pipeline. Writing Level 1 is a simple start

@@ -19,10 +19,12 @@ Avoid duplicating contents; label older versions clearly if retaining links.
 
 ## Checks and next action
 
+- Expected behavior, including when missing information should lead to a question:
 - What was actually run or checked, against which files/versions, and the result:
 - What has not been run or checked:
 - Next action; use instructions, limits and owner where relevant:
 
-Review this document and its links before starting the next chat. Read this
+Review this document and its links before starting a fresh conversation in the
+same working folder/current checkout; confirm the saved files are present. Read this
 Markdown entry point first, then the relevant linked artifacts.
 See [phase-handoffs.md](phase-handoffs.md) for phase examples.

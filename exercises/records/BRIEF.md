@@ -16,7 +16,7 @@ work and the supplied priorities. Use the fictional review date **10 March 2026*
 Explain what is overdue and what cannot be judged from the available information.
 Choose how to present the findings.
 
-## Level 3 — Something you can use again
+## Level 3 — Harder input and failure handling
 
 Create a reusable check for another task list. It should distinguish an issue in
 one task from a file it cannot reliably check. Extra inputs are
@@ -24,6 +24,9 @@ one task from a file it cannot reliably check. Extra inputs are
 [records-missing-column.csv](inputs/records-missing-column.csv).
 
 ## What makes a good result?
+
+Every level finishes with a skill, including a text-only method. Level 3 adds
+harder input handling; reuse is not reserved for this level.
 
 Findings are supported by the source, complete tasks are not incorrectly flagged,
 and missing names or dates remain unknown. [Data definitions](DATA.md) explain

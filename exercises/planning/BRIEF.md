@@ -13,6 +13,7 @@ requirements, not facts about your organisation.
 
 Start in chat: ask Copilot to interview you, up to three questions one at a time.
 Check its summary and correct assumptions. No files are needed for this opening.
+Three questions is a starting point; resolve essential unknowns before building.
 After files are introduced, [brief-first.json](inputs/brief-first.json) preserves
 the same requirements for the facilitator's checks. Save your own Markdown problem spec
 after the file explanation, review it and read it in a fresh chat for Design.
@@ -25,11 +26,14 @@ or an index linking the other files. Start each fresh chat from that Markdown fi
 
 - **Level 1:** make a useful first plan; check it against the goal and constraints.
 - **Level 2:** improve one weakness, such as unclear outcomes or no time buffer.
-- **Level 3:** make the method work for another meeting or another instance of
-  your own problem. The [next brief](inputs/brief-next.json) offers a 20-minute case.
+- **Level 3:** handle harder inputs or extra constraints, such as competing
+  priorities in a shorter meeting. The [next brief](inputs/brief-next.json) offers
+  a 20-minute case to extend.
 
 Choose your own requests and approach; completing every level is not required.
 If the problem is your own, adapt the checks to what success means for you.
+All levels finish with a skill; a Level 1 method can be text-only. Decide expected
+behavior before building, including when missing information should lead to a question.
 
 ## What makes the shared plan useful?
 
@@ -42,6 +46,8 @@ cannot prove that discussion will be useful or that people agreed to an action.
 
 Finish by [packaging the working method as a skill](../package-as-skill.md),
 including the Markdown phase documents and all needed files. Test it in a fresh
-chat with a new case. Record incomplete packaging or checks honestly.
+conversation in the same workspace with a new case. Also check a request missing
+one essential input: it should ask rather than invent a value. Separate reusable
+rules from this first meeting's values. Record incomplete packaging or checks honestly.
 
 [Worked help](README.md) is available if needed. Try your own approach first.

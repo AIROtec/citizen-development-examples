@@ -16,13 +16,16 @@ Create a meeting follow-up that makes agreed actions, open questions and tentati
 ideas easy to distinguish. Make it easy for the reader to find the supporting
 source. Choose the structure and tone yourself.
 
-## Level 3 — Something you can use again
+## Level 3 — Harder input and missing information
 
 Create a reusable way to produce a faithful handoff from different meeting notes.
 Use [notes-next.md](inputs/notes-next.md) to judge whether it handles different
 commitments and missing information without relying on the first meeting.
 
 ## What makes a good result?
+
+Every level finishes with a skill, including a text-only method. Level 3 adds
+harder input handling; reuse is not reserved for this level.
 
 Every claimed commitment is supported by the notes. Missing owners and dates stay
 unknown; a suggestion is not an agreement. The result is useful to its intended

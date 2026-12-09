@@ -16,7 +16,7 @@ Create a report that shows Completed sales by **order month**, with enough detai
 for a colleague to understand what is included and excluded. Choose the layout
 and any visual yourself. OrderDate and DeliveryDate mean different things.
 
-## Level 3 — Something you can use again
+## Level 3 — Harder input and failure handling
 
 Create a reporting method that works with another export and makes unusable input
 visible instead of producing a misleading result. Extra inputs are
@@ -24,6 +24,9 @@ visible instead of producing a misleading result. Extra inputs are
 [sales-missing-status.csv](inputs/sales-missing-status.csv).
 
 ## What makes a good result?
+
+Every level finishes with a skill, including a text-only method. Level 3 adds
+harder input handling; reuse is not reserved for this level.
 
 The figures follow the source and agreed rule, exclusions are clear, and unknown
 or invalid data is not guessed. Keep the inputs unchanged and save your result

@@ -5,6 +5,25 @@ your checked method. Keep the same problem and the artifacts developed through
 Understand, Design, Build, and Test and improve. Package those into the skill
 instead of starting a different example at the end.
 
+Every difficulty level ends with a skill; a simple text-only method is valid.
+Higher levels add harder inputs or constraints, not exclusive access to reuse.
+
+## Turn the example into a reusable method
+
+Separate these before assembling the folder:
+
+| Role | Meeting example |
+| --- | --- |
+| Reusable rule | Read the current brief; fit its duration and required topics |
+| Variable input | Duration, participants, desired outcome and topics |
+| Original example | The first meeting was 30 minutes for six colleagues |
+| Missing-information behavior | Ask for the duration before creating a timed agenda |
+
+Keep the phase documents for traceability. Label original-case documents and
+superseded decisions as examples/history, rather than permanent instructions.
+Link current operational rules, templates and scripts directly from SKILL.md.
+The new case supplies its own values; do not silently reuse the original brief.
+
 ## What goes into it
 
 `SKILL.md` is the skill's Markdown entry point. It explains when to use the skill,
@@ -32,6 +51,10 @@ frontmatter containing a lowercase, hyphenated `name` and a `description` of
 what the skill does and when to use it. Keep Interactive + Ask every time;
 packaging a skill does not require broader tool permissions.
 
+A skill guides the agent; it does not install runtimes, file tools, dependencies
+or permissions. Record what the method needs and what was actually available.
+Keep the entry point concise and read supporting files only when relevant.
+
 Preserve everything needed for reuse, including decisions and limits. Keep
 unused drafts out of the active file index and label retained history. A new
 test input and its expected answer belong to the test, not to the skill's
@@ -39,18 +62,29 @@ instructions. A ZIP can transport the package; a ZIP alone is not a loaded skill
 
 ## Final fresh-chat check
 
-Review the complete folder and its links. In a fresh local session, verify that
-the skill is available and actually loaded. Give it a new case of the same
+Review the complete folder and its links. Use a fresh local conversation in the
+same working folder/current checkout, following the rehearsed app procedure.
+Verify the saved files are present and the skill is available and actually loaded.
+Give it a new case of the same
 problem and inspect the files it reads, any script it runs, and the actual result.
 Check that result against the new input and success criteria. An explicit read
 of `SKILL.md` is instruction loading; label it honestly if automatic skill
 discovery has not been observed.
+
+Define the expected result before running. Also try a separate request missing
+one essential input: a timed meeting agenda without a duration should prompt a
+question before scheduling. Make sure that value is not supplied elsewhere in
+the test context. Inspect the response and any actual files/tool calls. Record
+the model/environment, new-case result and missing-input result separately;
+neither an agent's success claim nor one passing example proves general reliability.
+During facilitator rehearsal, also try an unrelated request to check scope.
 
 Record these separately in the analysis or reuse guide:
 
 - **Packaged:** required files are present and links resolve.
 - **Loaded:** observed the skill instructions and relevant files being used.
 - **Checked on a new case:** actual execution/output was inspected against that case.
+- **Missing-input check:** observed a clarification request, or recorded the failure/unrun check.
 - **Remaining:** unrun checks, limitations, owner and next action.
 
 The shared meeting case uses a new meeting brief for this final check. For your

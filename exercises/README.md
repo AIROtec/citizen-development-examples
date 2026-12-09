@@ -14,15 +14,16 @@ brief](planning/BRIEF.md). Keep that same problem through the workshop.
 Copilot interviews you first; files and optional fixed-rule checks come later.
 The shared case is a 30-minute handover meeting for six colleagues.
 
-Choose a depth: a useful first result, one meaningful improvement, or reuse for a
-new case. You do not have to complete all three. [Prepared planning help](planning/README.md)
+Choose a depth: a useful first result, one meaningful improvement, or harder inputs
+and constraints. Every level finishes with a skill; text-only is valid. You do not
+have to complete all three levels. [Prepared planning help](planning/README.md)
 is available if needed; it is not a script everyone must follow.
 
 ## Save work between phases
 
 Before moving to another phase, follow [Save the work, start a fresh chat](phase-handoffs.md):
 keep the actual brief, design, script, Excel workbook, document, checked output
-or reusable template, with instructions where needed. Review the Markdown entry point and its relevant artifacts. Open a new chat,
+or reusable template, with instructions where needed. Review the Markdown entry point and its relevant artifacts. Start a fresh conversation in the same working folder/current checkout,
 read that Markdown file first and follow the links needed for the next phase. The [small note template](phase-note-template.md) is optional help.
 
 ## Additional optional resources

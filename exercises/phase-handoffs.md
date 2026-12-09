@@ -1,5 +1,12 @@
 # One Markdown entry point for each phase
 
+Markdown is our default format for text-based documents with AI: plain text with
+simple formatting for headings, lists, links and tables. People and AI tools can
+read and edit it easily. Use it for briefs, specifications, designs, instructions
+and analysis. This is a common convention, not a format AI requires. JSON holds
+structured data with explicit fields; scripts, Excel workbooks and other working
+files retain their own useful formats.
+
 Keep the same problem throughout. Every phase has a Markdown document that gives
 the next chat a clear starting point. It may contain the whole spec, design or
 analysis. When the work includes scripts, Excel workbooks, example data or other
@@ -31,9 +38,12 @@ review the problem spec in Markdown before Design. At each phase boundary:
 2. Read the Markdown and inspect relevant artifacts. Correct omissions; separate
    facts, assumptions, observed checks and checks not run. Verify links resolve
    to the intended files. Preserve sources and earlier useful versions.
-3. Start a **new chat**. Read the Markdown entry point first, then follow only
-   the links relevant to the next task. Keep normal permissions and project
-   guidance. Do not paste the whole transcript or load every older file.
+3. Start a **fresh conversation in the same working folder/current checkout**,
+   using the demonstrated app procedure. Verify the saved entry point and linked
+   files are present. Read the entry point, then only the links needed for the
+   next task. Keep normal permissions and project guidance. A new worktree may
+   not contain the previous checkout's uncommitted files. Do not paste the whole
+   transcript or load every older file.
 4. Ask it to restate the goal, constraints, actual checked state and next action.
    Inspect actual file use. If something is missing, fix the entry point or ask
    the person before proceeding.
@@ -52,9 +62,16 @@ An adaptable restart request:
 > for that task. State the goal, constraints, what has actually been checked and
 > the next action. Identify missing information before continuing.
 
-A fresh chat avoids relying on the previous conversation, but app or project
-instructions and other configured context may still apply. It is not a guarantee
-of entirely empty context or correct output. Inspect what was actually read.
+A fresh conversation avoids relying on the previous discussion, but app/project
+instructions, memory and other configured context may still apply. Choose useful
+context deliberately; do not reset after every prompt. It is not a guarantee of
+entirely empty context or correct output. Inspect what was actually read.
+
+The facilitator demonstrates one save → inspect → fresh conversation → read
+handoff before independent practice. Copilot chats and agent sessions differ;
+the exact installed-app procedure remains a live rehearsal check. If a failed
+test reveals a requirement or design problem, return to that phase and update
+its Markdown entry point before continuing.
 
 Keep choosing your own difficulty. If work is unfinished, capture that status
 and the next action in the Markdown entry point. Do not invent completed work
