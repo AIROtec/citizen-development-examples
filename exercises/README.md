@@ -4,7 +4,8 @@ The workshop follows five learning steps: **Understand → Design → Build → 
 and improve → Make reusable**. Clarify your problem, compare approaches, create
 a small version, check it and preserve what works. Return to earlier steps when
 you learn something new. Choose your depth. Each phase preserves the useful work in its natural format; record unfinished
-status honestly. A separate Markdown note is optional, only for missing context.
+status honestly. Every phase has a Markdown entry point: the whole spec, design
+or analysis, or an index linking the actual working files.
 
 ## Continue one problem
 
@@ -21,8 +22,8 @@ is available if needed; it is not a script everyone must follow.
 
 Before moving to another phase, follow [Save the work, start a fresh chat](phase-handoffs.md):
 keep the actual brief, design, script, Excel workbook, document, checked output
-or reusable template, with instructions where needed. Review the current artifact, open a new chat and explicitly
-read the relevant files. The [small note template](phase-note-template.md) is optional help.
+or reusable template, with instructions where needed. Review the Markdown entry point and its relevant artifacts. Open a new chat,
+read that Markdown file first and follow the links needed for the next phase. The [small note template](phase-note-template.md) is optional help.
 
 ## Additional optional resources
 

@@ -27,9 +27,10 @@ and a small Python checker. It does not establish a successful live agent run.
 
 Each phase keeps its actual useful artifacts: a brief, design sketch, script,
 Excel workbook, document, example data, checked output or reusable template.
-A separate Markdown note is optional and only fills missing context. Follow the [phase handoffs](exercises/phase-handoffs.md).
-Review the artifact, open a new chat and explicitly read only the files needed for
-the next phase. The [small note template](exercises/phase-note-template.md) is optional help.
+Every phase has a Markdown entry point: the whole spec/design/analysis or an
+index linking the other artifacts, decisions, status, checks and next action. Follow the [phase handoffs](exercises/phase-handoffs.md).
+Review that Markdown file and its artifacts. In a new chat, read it first,
+then follow only the links needed for the next phase. The [small note template](exercises/phase-note-template.md) is optional help.
 Start the opening in chat; save the first brief after files have been introduced.
 Keep assumptions and unfinished work visible. Do not copy the whole transcript.
 

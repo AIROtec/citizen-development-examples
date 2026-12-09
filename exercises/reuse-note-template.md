@@ -1,6 +1,6 @@
 # My working method
 
-Use this only where the working files lack clear next-use instructions. Link them and
+Use this optional template for the required Markdown reuse entry point. Link working files and
 the relevant evidence from earlier [phase artifacts](phase-handoffs.md).
 
 - Goal and intended user:

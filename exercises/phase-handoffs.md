@@ -1,61 +1,63 @@
-# Save the work, start a fresh chat
+# One Markdown entry point for each phase
 
-Keep the same problem throughout. Preserve the useful work from each phase in
-the format that suits it: a document, sketch, script, Excel workbook, example
-data, test output or reusable template. There is no required file extension or
-separate Markdown document for every phase. Give files clear names.
+Keep the same problem throughout. Every phase has a Markdown document that gives
+the next chat a clear starting point. It may contain the whole spec, design or
+analysis. When the work includes scripts, Excel workbooks, example data or other
+files, the Markdown document acts as their index.
 
-The actual working files are the handoff. Add a short note only for context the
-files do not contain, such as a decision, untested assumption or next action.
-That context can also live in a workbook's instructions sheet or a document's
-existing notes. Avoid duplicating information just to fill a template.
+Keep the actual working files in their useful formats. The Markdown file explains
+their purpose, links the current versions and records decisions, actual status,
+checks and the next action. Do not copy a workbook or script into Markdown just
+to make it the only file. Keep the entry point concise and useful.
 
-| Phase | Save | Include |
+| Phase | Markdown entry point | Contents or linked artifacts |
 | --- | --- | --- |
-| 1. Understand | Problem brief, requirements document or annotated example | Goal, user, constraints, success criteria, confirmed facts and open assumptions |
-| 2. Design | Sketch, outline, workbook layout or sample input/output | Chosen approach and why, scope, relevant inputs/output and planned checks |
-| 3. Build | Actual script, Excel workbook, document, example data or other output | Working files and inputs; actual run status and unfinished work where not evident |
-| 4. Test and improve | Improved files plus test results, logs, checked examples or validation sheet | Expected versus actual results, evidence, changes/rechecks and checks not run |
-| 5. Make reusable | Reusable script, workbook, template or optional skill, with use instructions | Required files, use/check steps, limits, owner and when human review is needed |
+| 1. Understand | Problem spec, e.g. `spec.md` | Goal, user, constraints, success criteria, facts, assumptions and relevant examples |
+| 2. Design | Design, e.g. `design.md` | Chosen approach and why, scope and planned checks; links to sketches, workbook layouts or sample input/output where useful |
+| 3. Build | Build description or index, e.g. `build.md` | What exists, how to use it and actual run status; links to scripts, workbooks, documents, inputs or outputs |
+| 4. Test and improve | Analysis, e.g. `analysis.md` | Expected versus actual results, evidence, changes/rechecks and checks not run; links to improved files, logs or checked examples |
+| 5. Make reusable | Next-use guide or index, e.g. `README.md` | Required files, use/check steps, limits, owner and human review; links to the reusable tool, workbook, template or optional skill |
 
-Start the opening interview in chat only. Once files have been introduced, save
-and review the problem brief before Design. At each later phase boundary:
+The filenames are examples; the Markdown entry point is the common practice.
+Use the [entry-point template](phase-note-template.md) if helpful, or write your
+own spec, design or analysis. Preserve earlier phase documents and update
+affected decisions when you return to them.
 
-1. Save or update the actual working artifacts. Add only missing handoff context.
-2. Inspect them yourself. Correct omissions and separate facts, assumptions,
-   observed checks and checks not run. Preserve sources and working files.
-3. Start a **new chat**, then explicitly ask it to read the next phase's relevant
-   files. Keep normal permissions and project guidance. Do not paste the whole transcript.
-4. Ask it to restate the goal, constraints and next action before proceeding.
-   Confirm it used the right files; if something is missing, clarify or fix the handoff.
+Start the opening interview in chat only. After files are introduced, save and
+review the problem spec in Markdown before Design. At each phase boundary:
 
-Suggested loading: Design reads the brief and relevant examples; Build reads
-the chosen design and selected inputs; Test reads the success criteria and
-actual work/input; Reuse reads the checked working files and test evidence. The reuse
-instructions should identify what a later run needs. Load only relevant material;
-do not automatically load every saved artifact or all older versions.
+1. Save the actual work and update its Markdown entry point. Use relative links
+   to current files and explain which ones the next phase needs.
+2. Read the Markdown and inspect relevant artifacts. Correct omissions; separate
+   facts, assumptions, observed checks and checks not run. Verify links resolve
+   to the intended files. Preserve sources and earlier useful versions.
+3. Start a **new chat**. Read the Markdown entry point first, then follow only
+   the links relevant to the next task. Keep normal permissions and project
+   guidance. Do not paste the whole transcript or load every older file.
+4. Ask it to restate the goal, constraints, actual checked state and next action.
+   Inspect actual file use. If something is missing, fix the entry point or ask
+   the person before proceeding.
 
-For example, the shared meeting case could produce a brief, an agenda outline,
-an Excel agenda or a JSON agenda with a Python checker, check results, and a
-reusable agenda template. These are format choices, not a prescribed pipeline.
-The supplied worked case uses JSON and Python; an Excel workbook is an alternative,
-not an included or verified fixture. Verify that the agent actually reads the
-relevant sheets, formulas, data or code; seeing a filename is not reading its contents.
+For example, `design.md` can contain the whole agenda design. Later, `build.md`
+can index an Excel agenda or a JSON agenda with a Python checker. `analysis.md`
+records actual findings and links the checked version and evidence. These are
+format choices, not a prescribed implementation pipeline. The supplied worked
+case uses JSON and Python; Excel is an alternative, not a supplied or verified
+fixture. A filename or link alone does not establish that the agent read the
+relevant sheets, formulas, data or code.
 
 An adaptable restart request:
 
-> Read [relevant file paths] for the [next phase]. State the goal, constraints,
-> what has actually been checked, and the next action. Identify missing information
-> before continuing. Use the saved files rather than assuming an earlier conversation.
+> Read [Markdown entry point] for the [next phase], then follow the links needed
+> for that task. State the goal, constraints, what has actually been checked and
+> the next action. Identify missing information before continuing.
 
-A fresh chat removes reliance on the previous conversation, but app or project
+A fresh chat avoids relying on the previous conversation, but app or project
 instructions and other configured context may still apply. It is not a guarantee
-of an entirely empty context or of correct output. Inspect what was actually read.
+of entirely empty context or correct output. Inspect what was actually read.
 
-Keep choosing your own difficulty. If work is unfinished, save that status and
-the next action; do not invent a completed result to fill an artifact. Returning
-to an earlier phase means updating its artifact and any affected later decisions.
-Formal skills and extra challenge levels remain optional.
-
-Prepared examples in this pack are help, not your personal handoff record. No
-live fresh-chat handoff has been verified by supplying this guide.
+Keep choosing your own difficulty. If work is unfinished, capture that status
+and the next action in the Markdown entry point. Do not invent completed work
+to fill a section. Formal skills and extra challenge levels remain optional.
+Prepared examples are help, not evidence that your own work or a fresh-chat
+handoff succeeded. These handoffs remain to be rehearsed live.

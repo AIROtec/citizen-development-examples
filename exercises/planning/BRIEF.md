@@ -14,11 +14,12 @@ requirements, not facts about your organisation.
 Start in chat: ask Copilot to interview you, up to three questions one at a time.
 Check its summary and correct assumptions. No files are needed for this opening.
 After files are introduced, [brief-first.json](inputs/brief-first.json) preserves
-the same requirements for the facilitator's checks. Save your own problem brief
+the same requirements for the facilitator's checks. Save your own Markdown problem spec
 after the file explanation, review it and read it in a fresh chat for Design.
 Follow the [phase handoffs](../phase-handoffs.md): each phase saves its useful working artifacts
 for the next chat, such as a brief, agenda workbook, script or checked example.
-Add a handoff note only for missing context. Keep actual working files and record unfinished work honestly.
+Every phase needs a Markdown entry point: the spec, design or analysis itself,
+or an index linking the other files. Start each fresh chat from that Markdown file. Keep actual working files and record unfinished work honestly.
 
 ## Choose your depth
 

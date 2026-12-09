@@ -7,8 +7,9 @@ prepared teaching aids, not an observed Copilot run or a required pipeline.
 The opening is chat only. After files are explained:
 
 Save your own phase artifacts using the [handoff guide](../phase-handoffs.md).
-Review each one and start the next phase in a fresh chat with only the relevant
-files. These worked fixtures supplement your record; they do not replace it.
+Keep a Markdown entry point for each phase: the whole result or an index to
+other files. Review it, then read it first in the next fresh chat and follow
+only relevant links. These worked fixtures supplement your record; they do not replace it.
 
 Prepared files available:
 
