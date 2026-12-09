@@ -1,6 +1,6 @@
 # My working method
 
-Use this as optional help for `05-reuse.md`. Link the current working files and
+Use this only where the working files lack clear next-use instructions. Link them and
 the relevant evidence from earlier [phase artifacts](phase-handoffs.md).
 
 - Goal and intended user:

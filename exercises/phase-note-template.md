@@ -1,5 +1,9 @@
 # [Phase and problem]
 
+Optional: use only for context missing from the actual working files. You do not
+need a separate Markdown note for every phase. Existing document notes or a
+workbook's instructions sheet can serve the same purpose. Skip redundant fields.
+
 - Goal and constraints:
 - Decisions and confirmed facts, with sources:
 - Assumptions or unanswered questions:

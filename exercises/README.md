@@ -3,8 +3,8 @@
 The workshop follows five learning steps: **Understand → Design → Build → Test
 and improve → Make reusable**. Clarify your problem, compare approaches, create
 a small version, check it and preserve what works. Return to earlier steps when
-you learn something new. Choose your depth. Each phase leaves a short saved
-artifact; unfinished work is recorded honestly rather than presented as complete.
+you learn something new. Choose your depth. Each phase preserves the useful work in its natural format; record unfinished
+status honestly. A separate Markdown note is optional, only for missing context.
 
 ## Continue one problem
 
@@ -20,8 +20,8 @@ is available if needed; it is not a script everyone must follow.
 ## Save work between phases
 
 Before moving to another phase, follow [Save the work, start a fresh chat](phase-handoffs.md):
-keep a problem brief, design, build record with actual files, check record and
-reuse instructions. Review the current artifact, open a new chat and explicitly
+keep the actual brief, design, script, Excel workbook, document, checked output
+or reusable template, with instructions where needed. Review the current artifact, open a new chat and explicitly
 read the relevant files. The [small note template](phase-note-template.md) is optional help.
 
 ## Additional optional resources

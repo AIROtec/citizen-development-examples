@@ -25,8 +25,9 @@ and a small Python checker. It does not establish a successful live agent run.
 
 ## Save an artifact, start a fresh chat
 
-Each phase keeps a short record: problem brief, design, build record plus actual
-working files, check record and reuse instructions. Follow the [phase handoffs](exercises/phase-handoffs.md).
+Each phase keeps its actual useful artifacts: a brief, design sketch, script,
+Excel workbook, document, example data, checked output or reusable template.
+A separate Markdown note is optional and only fills missing context. Follow the [phase handoffs](exercises/phase-handoffs.md).
 Review the artifact, open a new chat and explicitly read only the files needed for
 the next phase. The [small note template](exercises/phase-note-template.md) is optional help.
 Start the opening in chat; save the first brief after files have been introduced.

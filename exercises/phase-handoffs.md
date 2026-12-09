@@ -1,33 +1,46 @@
 # Save the work, start a fresh chat
 
-Keep the same problem throughout. Each phase leaves a small artifact that lets
-you continue without relying on the old conversation. A few useful bullets are
-enough. Use the suggested names below, or your own clear names, in your work folder.
+Keep the same problem throughout. Preserve the useful work from each phase in
+the format that suits it: a document, sketch, script, Excel workbook, example
+data, test output or reusable template. There is no required file extension or
+separate Markdown document for every phase. Give files clear names.
+
+The actual working files are the handoff. Add a short note only for context the
+files do not contain, such as a decision, untested assumption or next action.
+That context can also live in a workbook's instructions sheet or a document's
+existing notes. Avoid duplicating information just to fill a template.
 
 | Phase | Save | Include |
 | --- | --- | --- |
-| 1. Understand | `01-problem.md` | Goal, intended user, constraints, success criteria, confirmed facts and open assumptions |
-| 2. Design | `02-design.md` | Chosen approach and why, smallest useful scope, relevant inputs, output and planned checks |
-| 3. Build | `03-build.md` plus the actual work | What exists, paths to output and any code/template, how it was produced, actual run status and unfinished work |
-| 4. Test and improve | `04-checks.md` | Input/version checked, expected versus actual result, evidence, changes and rechecks, failures and checks not run |
-| 5. Make reusable | `05-reuse.md` plus the working files | How to use it, required files, checking steps, limits, owner and when human review is needed |
+| 1. Understand | Problem brief, requirements document or annotated example | Goal, user, constraints, success criteria, confirmed facts and open assumptions |
+| 2. Design | Sketch, outline, workbook layout or sample input/output | Chosen approach and why, scope, relevant inputs/output and planned checks |
+| 3. Build | Actual script, Excel workbook, document, example data or other output | Working files and inputs; actual run status and unfinished work where not evident |
+| 4. Test and improve | Improved files plus test results, logs, checked examples or validation sheet | Expected versus actual results, evidence, changes/rechecks and checks not run |
+| 5. Make reusable | Reusable script, workbook, template or optional skill, with use instructions | Required files, use/check steps, limits, owner and when human review is needed |
 
 Start the opening interview in chat only. Once files have been introduced, save
 and review the problem brief before Design. At each later phase boundary:
 
-1. Ask the agent to save or update the phase artifact using the actual work.
-2. Read it yourself. Correct omissions and separate facts, assumptions, observed
-   checks and checks not run. Keep source and working files; a summary is not a backup.
+1. Save or update the actual working artifacts. Add only missing handoff context.
+2. Inspect them yourself. Correct omissions and separate facts, assumptions,
+   observed checks and checks not run. Preserve sources and working files.
 3. Start a **new chat**, then explicitly ask it to read the next phase's relevant
    files. Keep normal permissions and project guidance. Do not paste the whole transcript.
 4. Ask it to restate the goal, constraints and next action before proceeding.
    Confirm it used the right files; if something is missing, clarify or fix the handoff.
 
-Suggested loading: Design reads the problem brief; Build reads the brief, design
-and selected inputs; Test reads the success criteria, build record and actual
-work/input; Reuse reads the check record and current working files. The reuse
+Suggested loading: Design reads the brief and relevant examples; Build reads
+the chosen design and selected inputs; Test reads the success criteria and
+actual work/input; Reuse reads the checked working files and test evidence. The reuse
 instructions should identify what a later run needs. Load only relevant material;
 do not automatically load every saved artifact or all older versions.
+
+For example, the shared meeting case could produce a brief, an agenda outline,
+an Excel agenda or a JSON agenda with a Python checker, check results, and a
+reusable agenda template. These are format choices, not a prescribed pipeline.
+The supplied worked case uses JSON and Python; an Excel workbook is an alternative,
+not an included or verified fixture. Verify that the agent actually reads the
+relevant sheets, formulas, data or code; seeing a filename is not reading its contents.
 
 An adaptable restart request:
 
