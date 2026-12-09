@@ -1,31 +1,36 @@
-# Numbers: a checked sales report
+# Numbers: make a useful sales summary
 
-To start before the clean file exists, use the separate source-to-report exercise in the main pack. Copilot
-locates the fictional export and investigates an ambiguous status; Python applies
-documented conversions and calculates this same result. Use the clean input below
-as a continuation point if you need to start at reporting.
+**Start here:** [sales-first.csv](inputs/sales-first.csv), a small fictional order
+export. You do not need your own business problem. Choose one task level; start
+with Level 1 if unsure. You do not have to complete every level.
 
-All orders are fictional. Use `inputs/sales-first.csv`. One row is one order;
-amounts are non-negative net EUR. OrderDate and DeliveryDate have different meanings.
+## Level 1 — A clear answer
 
-Create a separate report of Completed order count and amount. Exclude Cancelled
-orders and make exclusions clear. Check one included row, the total and the rule.
-Required columns: OrderID, OrderDate, DeliveryDate, Status, AmountEUR. IDs must be
-unique/nonempty; dates valid YYYY-MM-DD; Status Completed or Cancelled; amounts
-finite and non-negative. Validate every row before filtering. Missing/invalid
-required data must stop report creation; do not infer missing values.
-Column names must be unique. An empty file or a header with no order rows stops
-report creation. A nonempty file containing only Cancelled orders is valid:
-report zero Completed orders and EUR 0, with the exclusions shown.
+Create a short summary of how many orders were Completed and their total value
+in EUR. Exclude Cancelled orders. Choose a format that makes the answer easy to
+understand and check it against the source.
 
-Plan one improvement: totals by **OrderDate month**. Check the original total
-again after the change. Use `inputs/sales-next.csv` in a fresh local session to
-test reuse. Keep the saved code for unchanged rules. A facilitator may provide a separate unseen input for a final skill demonstration.
+## Level 2 — A useful report
 
-Use `sales-missing-status.csv` to explore a failure and recovery. Obtain the correct
-source rather than filling the missing column by guessing. If blocked, inspect a
-copy of `scripts/` and continue. Its prepared script includes an optional monthly
-output setting; enabling and checking that setting is a useful continuation.
+Create a report that shows Completed sales by **order month**, with enough detail
+for a colleague to understand what is included and excluded. Choose the layout
+and any visual yourself. OrderDate and DeliveryDate mean different things.
 
-Save your result, script, checks and reuse note. Write your own requests; you do
-not have to write Python by hand or create an agent skill.
+## Level 3 — Something you can use again
+
+Create a reporting method that works with another export and makes unusable input
+visible instead of producing a misleading result. Extra inputs are
+[sales-next.csv](inputs/sales-next.csv) and
+[sales-missing-status.csv](inputs/sales-missing-status.csv).
+
+## What makes a good result?
+
+The figures follow the source and agreed rule, exclusions are clear, and unknown
+or invalid data is not guessed. Keep the inputs unchanged and save your result
+and enough of your method to use it again. [Data definitions](DATA.md) explain
+the fields and the supplied script's stricter validation contract.
+
+Use your own words with Copilot and choose how to solve the task. Code, a particular
+file format and a formal skill are not required for every level. If you want help,
+`scripts/` contains a labeled worked method; choose one saved checkpoint from
+the main pack if useful. These are optional help, not a required sequence.

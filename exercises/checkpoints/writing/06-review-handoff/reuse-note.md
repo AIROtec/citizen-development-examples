@@ -2,7 +2,7 @@
 
 - Goal/user: turn meeting notes into a traceable action list for a colleague.
 - Files: this copied folder; inputs/ holds fictional sources, outputs/ holds saved examples; method.md contains the rules.
-- Input: inputs/notes-next.md; BRIEF.md gives the field/meaning contract.
+- Input: inputs/notes-next.md; BRIEF.md gives task choices; DATA.md (where supplied) gives the input contract.
 - Rules: method.md; CHECKS.md has worked checks for this input.
 - Repeat: Read method.md and inputs/notes-next.md in a fresh local conversation. Write your own request to create outputs/my-actions.md. Compare that new result with the source before opening the worked answer.
 - Output: outputs/my-actions.md; choose another unused name on the next run.

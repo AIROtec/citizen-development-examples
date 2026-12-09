@@ -2,8 +2,8 @@
 
 - Goal/user: identify maintenance tasks needing follow-up.
 - Files: this copied folder; inputs/ holds fictional sources, outputs/ holds saved examples; scripts/ contains the supplied executable.
-- Input: inputs/records-next.csv; BRIEF.md gives the field/meaning contract.
-- Rules: BRIEF.md; CHECKS.md has worked checks for this input.
+- Input: inputs/records-next.csv; BRIEF.md gives task choices; DATA.md (where supplied) gives the input contract.
+- Rules: DATA.md; CHECKS.md has worked checks for this input.
 - Repeat: python scripts/check_records.py inputs/records-next.csv outputs/my-result.json --overdue
 - Output: outputs/my-result.json; choose another unused name on the next run.
 - Check already demonstrated: N02 missing Owner; N04 missing DueDate; N05 invalid DueDate (30 February). Add overdue to N02: four issues across three tasks. A missing or invalid date cannot establish overdue status. Due on the review date is not overdue.

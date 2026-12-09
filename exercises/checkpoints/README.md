@@ -1,4 +1,8 @@
-# Pick up at any step
+# Optional worked examples
+
+Start with a route brief and choose a task level. These folders are optional
+help; their numbering describes a prepared example, not a required participant
+pipeline. Pick only what helps with your chosen task.
 
 These are complete, prepared worked examples. Open a route, choose a checkpoint
 and copy that entire checkpoint folder into your workspace. Each numbered route

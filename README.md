@@ -10,27 +10,29 @@ All people, orders, meetings and maintenance tasks in these examples are fiction
    extract the ZIP, and open the extracted folder in your agent application.
 2. In Copilot, start with **Interactive** session mode and **Ask every time** tool
    permissions. Sandboxing is a separate access boundary; keep it in effect.
-3. Open [sales-first.csv](exercises/numbers/inputs/sales-first.csv). Ask the agent,
-   in your own words, to describe the file. Find a cancelled order and verify its
-   ID and amount directly in the source.
-4. Choose a route below. Keep original inputs unchanged and put your own work in
-   a separate `work/` folder. Save your actual run steps and checks using the
-   [reuse note](exercises/reuse-note-template.md).
+3. **No problem of your own?** Choose a supplied route below and open its starting
+   input. Start at Level 1 if unsure. You do not have to finish all levels.
+4. Read the brief, describe the result you want in your own words, and choose your
+   approach with the agent. Keep originals unchanged; save your own work in `work/`.
 
-## Choose a route
+## Choose a task
 
-| Route | What you practise |
-| --- | --- |
-| [Source to report](exercises/source-to-report/README.md) | Locate sources, investigate ambiguous meaning, prepare data and explain a checked report |
-| [Numbers](exercises/numbers/BRIEF.md) | Completed-order totals, monthly reporting, validation and new-input reuse |
-| [Writing](exercises/writing/BRIEF.md) | Agreed actions, source references and honest unknowns |
-| [Maintenance tasks](exercises/records/BRIEF.md) | Missing fields, invalid values and overdue checks |
-| [Demonstrations](exercises/demonstrations/README.md) | Compare exports and process a batch with explicit failures |
+| Route | Starting input | Level 1 | Level 2 | Level 3 |
+| --- | --- | --- | --- | --- |
+| [Numbers](exercises/numbers/BRIEF.md) | [Sales CSV](exercises/numbers/inputs/sales-first.csv) | Sales summary | Monthly report | Reusable reporting method |
+| [Writing](exercises/writing/BRIEF.md) | [Meeting notes](exercises/writing/inputs/notes-first.md) | Action list | Meeting handoff | Method for different notes |
+| [Maintenance tasks](exercises/records/BRIEF.md) | [Task list](exercises/records/inputs/records-first.csv) | Findings list | Follow-up view | Reusable check |
 
-[Worked checkpoints](exercises/checkpoints/README.md) let you resume partway
-through. Copy a whole checkpoint folder. These include prepared answers, review
-notes and optional skill examples; they are not evidence of your own execution
-or unseen assessments. Try the original brief first for an unaided attempt.
+Each brief gives a goal and what makes the result useful. Decide how to solve it;
+there is no required tool sequence or pipeline. Writing Level 1 is a simple start
+if you prefer text. Check the result against the source, then save enough to use
+it again. The [reuse note](exercises/reuse-note-template.md) can help.
+
+For more challenge, try the [messy-source task](exercises/source-to-report/README.md).
+For help, choose one [worked example](exercises/checkpoints/README.md) or inspect
+a route's fallback. These are prepared answers, not stages you must complete.
+Their execution does not prove that your own solution worked. [Comparison and
+batch examples](exercises/demonstrations/README.md) are optional demonstrations.
 
 ## Python
 
