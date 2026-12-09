@@ -1,5 +1,11 @@
 # Citizen development practice files — all information is fictional
 
+The workshop follows five learning steps: **Understand → Design → Build → Test
+and improve → Make reusable**. Clarify your problem, compare approaches, create
+a small version, check it and preserve what works. Return to earlier steps when
+you learn something new. The steps guide the teaching; choose your depth rather
+than treating them as five compulsory deliverables.
+
 **No problem of your own? Start here.** Choose one of the supplied routes below.
 Each has a ready-to-use input and three task levels. Start at Level 1 if unsure;
 choose a harder task if it suits you. You do not have to complete all three levels.

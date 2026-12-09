@@ -17,6 +17,12 @@ All people, orders, meetings and maintenance tasks in these examples are fiction
 
 ## Choose a task
 
+The learning steps are **Understand → Design → Build → Test and improve → Make
+reusable**. Clarify your goal and success criteria, compare approaches, build a
+small version, check it and save the working method with its limits. Return to
+earlier steps when needed; the three task levels offer depth, not a requirement
+to finish every step. Your own small problem is welcome.
+
 | Route | Starting input | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- | --- |
 | [Numbers](exercises/numbers/BRIEF.md) | [Sales CSV](exercises/numbers/inputs/sales-first.csv) | Sales summary | Monthly report | Reusable reporting method |

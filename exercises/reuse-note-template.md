@@ -14,6 +14,7 @@
 - What to do if input is invalid or execution fails:
 - What I changed and rechecked:
 - What remains unfinished or untested:
+- Who checks or updates the method, and when human review is needed:
 - Who to ask if a run fails or the result is unclear:
 
 Use actual observed paths and steps. Do not copy the whole chat as a substitute
