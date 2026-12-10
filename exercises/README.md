@@ -1,5 +1,7 @@
 # Citizen development practice files — all information is fictional
 
+Start the current workshop with the [supplier quote comparison brief](supplier-quotes/BRIEF.md). It links to both supplier documents. Earlier exercise packs below are optional references.
+
 The workshop follows five learning steps: **Understand → Design → Build → Test
 and improve → Make reusable**. Clarify your problem, compare approaches, create
 a small version, check it and preserve what works. Return to earlier steps when
