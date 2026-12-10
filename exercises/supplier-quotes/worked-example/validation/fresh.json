@@ -1,0 +1,55 @@
+{
+  "requirements": {
+    "P9": 7,
+    "C3": 36
+  },
+  "deadline_days": 6,
+  "quotes": [
+    {
+      "supplier": "Kestrel",
+      "currency": "EUR",
+      "tax_basis": "ex_vat",
+      "days": 4,
+      "freight": 10,
+      "terms_source": "sources.txt, Kestrel paragraph",
+      "items": {
+        "P9": {
+          "pack": 1,
+          "basis": "piece",
+          "rate": "8",
+          "source": "sources.txt, K-8 plate term"
+        },
+        "C3": {
+          "pack": 1,
+          "basis": "piece",
+          "rate": ".50",
+          "source": "sources.txt, K-8 clip term"
+        }
+      }
+    },
+    {
+      "supplier": "Elm",
+      "currency": "EUR",
+      "tax_basis": "ex_vat",
+      "days": 6,
+      "freight": 12,
+      "terms_source": "sources.txt, Elm paragraph",
+      "items": {
+        "P9": {
+          "pack": 4,
+          "basis": "kg",
+          "rate": "3",
+          "source": "sources.txt, E-2 plate term",
+          "kg_each": 2
+        },
+        "C3": {
+          "pack": 20,
+          "basis": "pack",
+          "rate": "8",
+          "source": "sources.txt, E-2 clip term"
+        }
+      },
+      "free_from": 64
+    }
+  ]
+}
