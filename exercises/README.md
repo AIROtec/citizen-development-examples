@@ -17,15 +17,7 @@ goes to its service/provider for processing. During Design, record external
 dependencies, allowed access and data destinations; no corporate connection is
 required for practice.
 
-Start with a small problem of your own, or use the shared [meeting-planning
-brief](planning/BRIEF.md). Keep that same problem through the workshop.
-Copilot interviews you first; files and optional fixed-rule checks come later.
-The shared case is a 30-minute handover meeting for six colleagues.
-
-Choose a depth: a useful first result, one meaningful improvement, or harder inputs
-and constraints. Every level finishes with a skill; text-only is valid. You do not
-have to complete all three levels. [Prepared planning help](planning/README.md)
-is available if needed; it is not a script everyone must follow.
+Choose your own small permitted problem or the [supplier quote brief](supplier-quotes/BRIEF.md). Start with the decision you want to make, then choose your approach with the agent. The [worked example](supplier-quotes/worked-example/README.md) is optional help after your own attempt.
 
 ## Save work between phases
 
@@ -37,7 +29,7 @@ read that Markdown file first and follow the links needed for the next phase. Th
 ## Additional optional resources
 
 
-These routes are available if you choose them. They are not separate examples
+The earlier [meeting-planning brief](planning/BRIEF.md) and the routes below are available for independent practice. They are not separate examples
 that the facilitator switches to during the five-step story.
 
 | Route | Starting input | Possible result |

@@ -5,19 +5,18 @@ your checked method. Keep the same problem and the artifacts developed through
 Understand, Design, Build, and Test and improve. Package those into the skill
 instead of starting a different example at the end.
 
-Every difficulty level ends with a skill; a simple text-only method is valid.
-Higher levels add harder inputs or constraints, not exclusive access to reuse.
+A simple text-only method is valid. Choose the resources your task needs.
 
 ## Turn the example into a reusable method
 
 Separate these before assembling the folder:
 
-| Role | Meeting example |
+| Role | Supplier comparison example |
 | --- | --- |
-| Reusable rule | Read the current brief; fit its duration and required topics |
-| Variable input | Duration, participants, desired outcome and topics |
-| Original example | The first meeting was 30 minutes for six colleagues |
-| Missing-information behavior | Ask for the duration before creating a timed agenda |
+| Reusable rule | Normalize the offers, validate the JSON, calculate delivered costs and check the result against its source |
+| Variable input | Required quantities, quoted units, order increments and freight terms |
+| Original example | Keep the original buyer’s brief and quoted values in the example files |
+| Missing information | Look for a required conversion factor in the source. If it is absent, ask for clarification |
 
 Keep the phase documents for traceability. Label original-case documents and
 superseded decisions as examples/history, rather than permanent instructions.
@@ -38,7 +37,7 @@ Keep links relative and update them after copying files into the package.
 One possible layout, adapted to the work:
 
 ```text
-.github/skills/my-working-method/
+skills/my-working-method/
   SKILL.md             Instructions and links to the rest of the package
   references/          Spec, design, build index, analysis, rules and limits
   scripts/             Working code and checks, if used
@@ -58,6 +57,8 @@ links before you create the package; you do not need to memorize its syntax.
 A skill guides the agent; it does not install runtimes, file tools, dependencies
 or permissions. Record what the method needs and what was actually available.
 Keep the entry point concise and read supporting files only when relevant.
+
+For the published [supplier skill](../skills/supplier-quote-comparison/SKILL.md), the Python dependency is [jsonschema](../skills/supplier-quote-comparison/requirements.txt). The [worked example](supplier-quotes/worked-example/README.md) keeps the test inputs and saved output outside the reusable skill folder.
 
 Carry forward the [data route and connection dependencies](data-and-connections.md)
 from your design. Check the recipient and allowed data before sharing a skill;
@@ -80,8 +81,7 @@ of `SKILL.md` is instruction loading; label it honestly if automatic skill
 discovery has not been observed.
 
 Define the expected result before running. Also try a separate request missing
-one essential input: a timed meeting agenda without a duration should prompt a
-question before scheduling. Make sure that value is not supplied elsewhere in
+one essential input: a kilogram-priced offer without a documented weight per piece should prompt a clarification question before calculating a total. Make sure that value is not supplied elsewhere in
 the test context. Inspect the response and any actual files/tool calls. Record
 the model/environment, new-case result and missing-input result separately;
 neither an agent's success claim nor one passing example proves general reliability.
@@ -95,7 +95,7 @@ Record these separately in the analysis or reuse guide:
 - **Missing-input check:** observed a clarification request, or recorded the failure/unrun check.
 - **Remaining:** unrun checks, limitations, owner and next action.
 
-The shared meeting case uses a new meeting brief for this final check. For your
+The shared purchasing case uses a new supplier quote for this final check. For your
 own problem, choose an equivalent new input. The intended endpoint is a packaged
 and checked skill. If time or tools prevent completion, save the partial package
 and state exactly what remains; do not mark loading or testing complete by inference.
